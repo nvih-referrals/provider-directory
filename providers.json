@@ -1,6 +1,6 @@
 {
   "app": "specialty-provider-directory",
-  "exportedAt": "2026-11-24T18:00:04.537Z",
+  "exportedAt": "2026-12-09T00:20:53.261Z",
   "providers": [
     {
       "id": "mw17vvayh700d",
@@ -39,17 +39,18 @@
     },
     {
       "id": "mw18ebgrbd2fd",
-      "name": "Enloe Bariatric and Metabolic Services",
+      "name": "Enloe Bariatric Clinic",
       "specialty": "Bariatric Surgery",
-      "icon": "",
       "specialties": [
         "Bariatric Surgery"
       ],
+      "icon": "",
       "phone": "530-332-5350",
       "fax": "530-893-6032",
       "npi": "",
-      "address": "251 Cohasset Road, Ste. 240, Chico, CA 95926",
       "website": "https://www.enloe.org/care-treatment/bariatric-surgery/",
+      "address": "251 Cohasset Road, Ste. 240, Chico, CA 95926",
+      "locations": [],
       "accepted": [
         "Medi-Cal",
         "Medicare",
@@ -61,11 +62,10 @@
         "Kaiser"
       ],
       "services": [],
-      "locations": [],
       "notes": "",
       "status": "open",
-      "createdAt": "2026-11-03T22:00:16.011Z",
-      "updatedAt": "2026-11-06T18:13:11.371Z"
+      "updatedAt": "2026-12-04T21:31:01.639Z",
+      "createdAt": "2026-11-03T22:00:16.011Z"
     },
     {
       "id": "mw18x5w8u22dw",
@@ -2808,15 +2808,16 @@
       "id": "mw1cr6k8i026w",
       "name": "Dr. Jahangir Mahmoudi, MD",
       "specialty": "Neurology",
-      "icon": "",
       "specialties": [
         "Neurology"
       ],
+      "icon": "",
       "phone": "530-674-7655",
       "fax": "530-674-7657",
-      "npi": "",
-      "address": "1290 Lincoln Rd. Ste. 2, Yuba City, CA 95991",
+      "npi": "1801106752",
       "website": "",
+      "address": "1290 Lincoln Rd. Ste. 2, Yuba City, CA 95991",
+      "locations": [],
       "accepted": [
         "Medi-Cal",
         "Medicare",
@@ -2825,11 +2826,10 @@
       ],
       "notAccepted": [],
       "services": [],
-      "locations": [],
       "notes": "Keep referrals under 30 pages.",
       "status": "open",
-      "createdAt": "2026-11-04T00:02:14.648Z",
-      "updatedAt": "2026-11-05T22:46:08.142Z"
+      "updatedAt": "2026-12-04T17:57:00.462Z",
+      "createdAt": "2026-11-04T00:02:14.648Z"
     },
     {
       "id": "mw1csl4g5pfdh",
@@ -3373,15 +3373,16 @@
       "id": "mw1dflrns1qya",
       "name": "Adventist Health - Feather River Psychiatry",
       "specialty": "Psychiatry & Psychology",
-      "icon": "",
       "specialties": [
         "Psychiatry & Psychology"
       ],
-      "phone": "(530) 872-2000",
-      "fax": "(530) 332-1049",
+      "icon": "",
+      "phone": "530-872-2000",
+      "fax": "530-876-2585",
       "npi": "1912092792",
-      "address": "5125 Skyway, Paradise, CA 95969",
       "website": "",
+      "address": "5125 Skyway, Paradise, CA 95969",
+      "locations": [],
       "accepted": [
         "Medi-Cal",
         "Medicare",
@@ -3390,11 +3391,10 @@
       ],
       "notAccepted": [],
       "services": [],
-      "locations": [],
       "notes": "",
       "status": "open",
-      "createdAt": "2026-11-04T00:21:14.099Z",
-      "updatedAt": "2026-11-04T00:21:14.099Z"
+      "updatedAt": "2026-12-04T18:33:25.483Z",
+      "createdAt": "2026-11-04T00:21:14.099Z"
     },
     {
       "id": "mw1dge0dwyl86",
@@ -3967,15 +3967,16 @@
       "id": "mw2aeu3g68klv",
       "name": "Summit Physical Therapy",
       "specialty": "Physical Therapy",
-      "icon": "",
       "specialties": [
         "Physical Therapy"
       ],
+      "icon": "",
       "phone": "530-487-8965",
       "fax": "530-384-8042",
       "npi": "",
-      "address": "555 Flying V St., Ste. 5, Chico, CA 95928",
       "website": "",
+      "address": "555 Flying V St., Ste. 5, Chico, CA 95928",
+      "locations": [],
       "accepted": [
         "Blue Cross",
         "Blue Shield",
@@ -3990,11 +3991,10 @@
       ],
       "notAccepted": [],
       "services": [],
-      "locations": [],
-      "notes": "Provider specializes in foot, knee and shoulder pain/injuries. Latest appts are 4:00pm and 5:00pm (depends on day).",
+      "notes": "Referrals expire after 90 days from date on our referral.\nProvider specializes in foot, knee and shoulder pain/injuries. Latest appts are 4:00pm and 5:00pm (depends on day).",
       "status": "open",
-      "createdAt": "2026-11-04T15:44:25.564Z",
-      "updatedAt": "2026-11-05T22:57:22.164Z"
+      "updatedAt": "2026-12-02T19:17:28.531Z",
+      "createdAt": "2026-11-04T15:44:25.564Z"
     },
     {
       "id": "mw2afrafctu9t",
@@ -4028,15 +4028,16 @@
       "id": "mw2agqr16dh3a",
       "name": "Valponi & Wagner Physical Therapy",
       "specialty": "Physical Therapy",
-      "icon": "",
       "specialties": [
         "Physical Therapy"
       ],
+      "icon": "",
       "phone": "530-894-0221",
-      "fax": "530-605-2062",
+      "fax": "530-894-0285",
       "npi": "",
-      "address": "1430 Esplanade Ste. 8, Chico, CA 95926",
       "website": "",
+      "address": "1430 Esplanade Ste. 8, Chico, CA 95926",
+      "locations": [],
       "accepted": [
         "Medicare",
         "Partnership",
@@ -4046,11 +4047,10 @@
         "Medi-Cal"
       ],
       "services": [],
-      "locations": [],
       "notes": "",
       "status": "open",
-      "createdAt": "2026-11-04T15:45:54.541Z",
-      "updatedAt": "2026-11-05T22:57:41.134Z"
+      "updatedAt": "2026-12-08T19:55:03.498Z",
+      "createdAt": "2026-11-04T15:45:54.541Z"
     },
     {
       "id": "mw2ahggvefi7f",
@@ -4972,15 +4972,16 @@
       "id": "mw2blzssz9nno",
       "name": "Northstate Plastic Surgery",
       "specialty": "Plastic & Reconstructive Surgery",
-      "icon": "",
       "specialties": [
         "Plastic & Reconstructive Surgery"
       ],
+      "icon": "",
       "phone": "530-345-5900",
       "fax": "530-345-5995",
       "npi": "1346339785",
+      "website": "https://northstateplasticsurgery.com/",
       "address": "1260 East Avenue Ste. #100, Chico, CA 95926",
-      "website": "",
+      "locations": [],
       "accepted": [
         "Medi-Cal",
         "Medicare",
@@ -4989,11 +4990,10 @@
       ],
       "notAccepted": [],
       "services": [],
-      "locations": [],
       "notes": "BMI requirements for certain conditions.\nConservative treatment requirements for certain conditions.\nPartnership will not cover for cosmetic conditions/procedures.",
       "status": "open",
-      "createdAt": "2026-11-04T16:17:59.164Z",
-      "updatedAt": "2026-11-05T22:58:16.452Z"
+      "updatedAt": "2026-12-04T22:27:16.200Z",
+      "createdAt": "2026-11-04T16:17:59.164Z"
     },
     {
       "id": "mw2boq8e23m96",
@@ -5026,16 +5026,15 @@
       "id": "mw2bqsrp3vmlb",
       "name": "Capital Pediatric Cardiology",
       "specialty": "Pediatric Cardiology",
+      "icon": "",
       "specialties": [
         "Pediatric Cardiology"
       ],
-      "icon": "",
       "phone": "530-903-5825",
       "fax": "916-710-8113",
       "npi": "1508211277",
-      "website": "",
       "address": "670 Rio Lindo Ave Ste. 900, Chico, CA 95926",
-      "locations": [],
+      "website": "",
       "accepted": [
         "Medi-Cal",
         "Partnership",
@@ -5043,10 +5042,11 @@
       ],
       "notAccepted": [],
       "services": [],
+      "locations": [],
       "notes": "Multiple locations\nAlt fax: 916-737-5854\nReferrals line: 916-750-2328",
       "status": "open",
-      "updatedAt": "2026-11-18T23:44:31.946Z",
-      "createdAt": "2026-11-04T16:21:43.333Z"
+      "createdAt": "2026-11-04T16:21:43.333Z",
+      "updatedAt": "2026-11-18T23:44:31.946Z"
     },
     {
       "id": "mw2bsfkw434kc",
@@ -5479,22 +5479,25 @@
       "id": "mw2cdkqu1pkem",
       "name": "Orthopedic Associates",
       "specialty": "Orthopedics",
-      "icon": "personal_injury",
       "specialties": [
         "Orthopedics"
       ],
+      "icon": "personal_injury",
       "phone": "530-897-4500",
       "fax": "530-897-4544",
       "npi": "1235108077",
-      "address": "131 Raley Blvd., Chico, CA 95928",
       "website": "https://www.oanc.org/",
+      "address": "131 Raley Blvd., Chico, CA 95928",
+      "locations": [],
       "accepted": [
         "Medicare",
         "Private"
       ],
       "notAccepted": [
         "Medi-Cal",
-        "Partnership"
+        "Medi-Cal Secondary",
+        "Partnership",
+        "Partnership Secondary"
       ],
       "services": [
         "CT scans",
@@ -5504,11 +5507,10 @@
         "Radiology",
         "Viscosupplementation"
       ],
-      "locations": [],
       "notes": "",
       "status": "open",
-      "createdAt": "2026-11-04T16:39:26.022Z",
-      "updatedAt": "2026-11-06T20:29:34.011Z"
+      "updatedAt": "2026-12-03T15:28:18.276Z",
+      "createdAt": "2026-11-04T16:39:26.022Z"
     },
     {
       "id": "mw2cee7o6dk8o",
@@ -8356,16 +8358,15 @@
       "id": "mwnyimwnbiqjk",
       "name": "UCSF General Surgery Parnassus",
       "specialty": "General Surgery",
+      "icon": "",
       "specialties": [
         "General Surgery"
       ],
-      "icon": "",
       "phone": "415-353-2161",
       "fax": "415-353-2505",
       "npi": "",
-      "website": "",
       "address": "400 Parnassus Ave., Fl. 2, San Francisco, CA 94143",
-      "locations": [],
+      "website": "",
       "accepted": [
         "Medi-Cal",
         "Medicare",
@@ -8374,10 +8375,33 @@
       ],
       "notAccepted": [],
       "services": [],
+      "locations": [],
       "notes": "",
       "status": "open",
-      "updatedAt": "2026-11-19T19:42:23.350Z",
-      "createdAt": "2026-11-19T19:42:23.350Z"
+      "createdAt": "2026-11-19T19:42:23.350Z",
+      "updatedAt": "2026-11-19T19:42:23.350Z"
+    },
+    {
+      "id": "mx5d925hw8dzf",
+      "name": "Adventist Health Lab and Imaging",
+      "specialty": "Radiology",
+      "specialties": [
+        "Radiology"
+      ],
+      "icon": "",
+      "phone": "530-876-2530",
+      "fax": "530-876-2533",
+      "npi": "",
+      "website": "",
+      "address": "5125 Skyway, Paradise, CA 95969",
+      "locations": [],
+      "accepted": [],
+      "notAccepted": [],
+      "services": [],
+      "notes": "",
+      "status": "open",
+      "updatedAt": "2026-12-02T00:06:55.781Z",
+      "createdAt": "2026-12-02T00:06:55.781Z"
     }
   ]
 }
